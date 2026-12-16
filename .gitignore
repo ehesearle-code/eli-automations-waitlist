@@ -5,3 +5,6 @@ out
 *.log
 AGENTS.md
 *.tsbuildinfo
+.env
+.env.*
+.env*

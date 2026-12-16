@@ -38,7 +38,7 @@ const emptyForm = (): FormState => ({
   selectedAddOns: [],
   otherPainPoint: "",
   leadsPerMonth: "",
-  updatesOptIn: false,
+  updatesOptIn: true,
   website: "",
 });
 
